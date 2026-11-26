@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../CSS/style.css">
+    <title>Catch The Falling Object</title>
+</head>
+<body>
+    <!-- start screen -->
+    <div class="start-screen" id="startScreen">
+    <h1>CATCH <span>the</span><br> FALLING ObJECTS</h1>
+    <p>Catch the fruits and avoid losing lives</p>
+    <button id="start">Start Game</button>
+</div>
+    <!--  begining the game  -->
+    <div  id="gameContainer">
+
+        <div class="header">
+
+    <div class="score-lives">
+    <div class="score">
+        <p>Score:<span id="score">0</span></p>
+        <img src="../Assests/images/coin.png" class="coin">
+        </div>
+        <div class="lives">
+
+    <span id="live">3</span>
+    <img src="../Assests/images/heart.png" class="heart">
+    </div>
+</div>
+<div id="icon">
+
+    <button id="pause"> <i class="fa-solid fa-pause"></i></button>
+
+    </div>
+</div>
+<img src="../Assests/images/basket (1).png" id="basket">
+</div>
+<div id="gameOver">
+    <h1>Game Over !</h1>
+</div>
+<audio id="catchSound"src="../Assests/audio/catch.mp3"></audio>
+<audio id="gameOverSound"src="../Assests/audio/game over.mp3"></audio>
+<script src="../JavaScript/script.js"></script>
+</body>
+</html>

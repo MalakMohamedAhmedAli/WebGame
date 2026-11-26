@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(238, 211, 176);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+#startScreen{
+    width: 1366px;
+    height: 768px;
+    background-image:url("../Assests/images/background.jpeg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 35px;
+    box-shadow: 0 8px 20px rgb(0,0,0,0.3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+    
+}
+#startScreen h1{
+    color: #fb7f31;
+    font-size: 48px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, Courier, monospace;
+    text-shadow: 3px 3px 3px rgb(0,0,0,0.3);
+    font-style: italic;
+}
+#startScreen h1 span{
+    color: #fb7f31;
+    font-family: 'Courier New', Courier, monospace;
+}
+#startScreen p{
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-shadow: 2px 2px 4px rgb(0,0,0,0.5);
+    display: b;
+}
+#start{
+    width: 180px;
+    height: 50px;
+    background-color: #d01524;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow:0 4px 10px rgb(0,0,0,0.3);
+    cursor: pointer;
+    margin-top: 20px;
+}
+#start:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+#gameContainer{
+    width: 1366px;
+    height: 768px;
+    background-image:url("../Assests/images/background.jpeg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 35px;
+    box-shadow: 0 8px 20px rgb(0,0,0,0.3);
+    overflow: hidden;
+    /* display: flex; */
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    display: none;
+    position: relative;
+    overflow-y: auto;
+    overflow-x: hidden;
+    
+}
+.header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 20px;
+
+    z-index: 100;
+    color: white;
+}
+.score,
+.lives{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px black;
+}
+.lives{
+    margin-left: 10px;
+}
+.coin,
+.heart{
+width: 28px;
+height: 28px;
+
+}
+#pause{
+    color: rgba(255, 255, 255, 0.803);
+    width: 28px;
+    height: 28px;
+    background-color: rgba(0, 0, 0, 0.69);
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+}
+#basket{
+    position:absolute;
+    width: 140px;
+    bottom: 35px;
+    /* left: 450px; */
+    z-index: 100;
+    filter: drop-shadow(0px 6px 10px rgb(0,0,0,0.35));
+    
+}
+.fruit{
+    width: 80px;
+    position: absolute;
+    z-index: 101;
+    top: 50px;
+}
+#gameOver{
+    width: 1366px;
+    height: 768px;
+    background-image:url("../Assests/images/background.jpeg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #d01524;
+    font-weight: bold;
+    font-size: 70px;
+    border-radius: 35px;
+    box-shadow: 0 8px 20px rgb(0,0,0,0.3);
+    overflow: hidden;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
